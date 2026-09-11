@@ -66,5 +66,5 @@ provafront/
 
 ## Acesso do GITHUB PAGES
 
-- https://github.com/MatheusGrisard/prova2
+- https://matheusgrisard.github.io/Prova2/
 
